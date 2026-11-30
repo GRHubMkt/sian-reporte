@@ -1,29 +1,29 @@
 {
-  "generado_en": "29/11/2026 10:02 (Cancún)",
-  "today_lbl": "29/11/2026",
+  "generado_en": "30/11/2026 10:03 (Cancún)",
+  "today_lbl": "30/11/2026",
   "mes_act": "11/2026",
   "mes_ant": "10/2026",
   "hoy": {
-    "leads": 1,
-    "activos": 1,
+    "leads": 0,
+    "activos": 0,
     "ventas": 0,
     "llamadas": 0,
-    "chats": 1,
+    "chats": 0,
     "abandono": 0
   },
   "ayer": {
-    "leads": 8,
-    "activos": 6,
+    "leads": 2,
+    "activos": 2,
     "ventas": 1,
-    "llamadas": 5,
-    "chats": 12,
-    "abandono": 1
+    "llamadas": 0,
+    "chats": 2,
+    "abandono": 0
   },
   "mtd": {
-    "leads": 542,
-    "ventas": 88,
+    "leads": 543,
+    "ventas": 89,
     "llamadas": 1144,
-    "chats": 1056
+    "chats": 1059
   },
   "pm_full": {
     "leads": 250,
@@ -31,22 +31,22 @@
     "llamadas": 376,
     "chats": 447
   },
-  "pm_mtd_leads": 232,
+  "pm_mtd_leads": 242,
   "funnel": {
-    "leads": 1969,
-    "activos": 289,
-    "abandono": 1327,
+    "leads": 1970,
+    "activos": 282,
+    "abandono": 1335,
     "duplicado": 107,
-    "ventas": 546,
+    "ventas": 547,
     "ganados": 8
   },
   "fuentes": [
     {
       "fuente": "meta_ad",
-      "mtd": 530,
-      "act": 78,
-      "ventas": 84,
-      "total": 1918
+      "mtd": 531,
+      "act": 71,
+      "ventas": 85,
+      "total": 1919
     },
     {
       "fuente": "organic",
@@ -71,11 +71,6 @@
     }
   ],
   "daily": [
-    {
-      "lbl": "09/11",
-      "leads": 17,
-      "ventas": 1
-    },
     {
       "lbl": "10/11",
       "leads": 29,
@@ -173,36 +168,36 @@
     },
     {
       "lbl": "29/11",
-      "leads": 1,
-      "ventas": 0
+      "leads": 2,
+      "ventas": 1
     }
   ],
   "sankey": [
     {
       "fuente": "meta_ad",
-      "total": 99,
-      "ai": 99,
+      "total": 80,
+      "ai": 80,
       "sin_ai": 0,
-      "ai_activo": 60,
-      "ai_aband": 39,
+      "ai_activo": 56,
+      "ai_aband": 24,
       "ai_dup": 0,
       "sinai_activo": 0,
       "sinai_aband": 0,
       "sinai_dup": 0,
-      "call": 49,
-      "chat": 11,
+      "call": 44,
+      "chat": 12,
       "call_cer": 9,
-      "call_sin": 40,
-      "chat_cer": 2,
+      "call_sin": 35,
+      "chat_cer": 3,
       "chat_sin": 9
     },
     {
       "fuente": "organic",
-      "total": 7,
-      "ai": 7,
+      "total": 4,
+      "ai": 4,
       "sin_ai": 0,
       "ai_activo": 2,
-      "ai_aband": 5,
+      "ai_aband": 2,
       "ai_dup": 0,
       "sinai_activo": 0,
       "sinai_aband": 0,
@@ -219,19 +214,18 @@
     "p50": 151,
     "p70": 150
   },
-  "sankey_periodo": "23/11 – 29/11 (últimos 7 días)",
-  "detalle_nuevos": [
+  "sankey_periodo": "24/11 – 30/11 (últimos 7 días)",
+  "detalle_nuevos": [],
+  "detalle_ventas": [
     {
-      "ref": "-",
+      "ref": "8880",
       "fecha": "29/11",
       "fuente": "meta_ad",
-      "etapa": "(sin etapa)",
+      "etapa": "Nuevo Lead - SIAN",
       "estatus": "Activo",
       "prob": 0,
-      "cerrador": "(sin asignar)"
-    }
-  ],
-  "detalle_ventas": [
+      "cerrador": "Peregrino SEH"
+    },
     {
       "ref": "8872",
       "fecha": "27/11",
@@ -942,22 +936,13 @@
       "estatus": "no_answer",
       "prob": 0,
       "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8686",
-      "fecha": "19/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "not_interested",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
     }
   ],
   "meta": {
     "spend": 6954.91,
     "updated": "17/06/2026",
-    "leads": 1918,
-    "cpl": 3.63,
+    "leads": 1919,
+    "cpl": 3.62,
     "auto": false
   }
 }

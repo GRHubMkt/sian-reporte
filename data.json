@@ -1,59 +1,59 @@
 {
-  "generado_en": "04/12/2026 17:14 (Cancún)",
-  "today_lbl": "04/12/2026",
+  "generado_en": "05/12/2026 17:05 (Cancún)",
+  "today_lbl": "05/12/2026",
   "mes_act": "12/2026",
   "mes_ant": "11/2026",
   "hoy": {
-    "leads": 15,
-    "activos": 14,
-    "ventas": 1,
-    "llamadas": 3,
-    "chats": 18,
+    "leads": 17,
+    "activos": 15,
+    "ventas": 9,
+    "llamadas": 0,
+    "chats": 17,
     "abandono": 0
   },
   "ayer": {
-    "leads": 23,
-    "activos": 17,
-    "ventas": 1,
-    "llamadas": 14,
-    "chats": 34,
-    "abandono": 2
+    "leads": 22,
+    "activos": 18,
+    "ventas": 3,
+    "llamadas": 15,
+    "chats": 36,
+    "abandono": 1
   },
   "mtd": {
-    "leads": 75,
-    "ventas": 10,
-    "llamadas": 83,
-    "chats": 120
+    "leads": 99,
+    "ventas": 22,
+    "llamadas": 119,
+    "chats": 166
   },
   "pm_full": {
     "leads": 557,
     "ventas": 93,
-    "llamadas": 1355,
-    "chats": 1114
+    "llamadas": 1364,
+    "chats": 1115
   },
-  "pm_mtd_leads": 47,
+  "pm_mtd_leads": 65,
   "funnel": {
-    "leads": 2059,
-    "activos": 277,
-    "abandono": 1394,
+    "leads": 2083,
+    "activos": 290,
+    "abandono": 1396,
     "duplicado": 109,
-    "ventas": 561,
+    "ventas": 573,
     "ganados": 6
   },
   "fuentes": [
     {
       "fuente": "meta_ad",
-      "mtd": 74,
-      "act": 52,
-      "ventas": 9,
-      "total": 2007
+      "mtd": 97,
+      "act": 66,
+      "ventas": 20,
+      "total": 2030
     },
     {
       "fuente": "organic",
-      "mtd": 1,
-      "act": 0,
-      "ventas": 1,
-      "total": 50
+      "mtd": 2,
+      "act": 1,
+      "ventas": 2,
+      "total": 51
     },
     {
       "fuente": "voice",
@@ -71,11 +71,6 @@
     }
   ],
   "daily": [
-    {
-      "lbl": "14/11",
-      "leads": 21,
-      "ventas": 3
-    },
     {
       "lbl": "15/11",
       "leads": 25,
@@ -164,7 +159,7 @@
     {
       "lbl": "02/12",
       "leads": 18,
-      "ventas": 3
+      "ventas": 4
     },
     {
       "lbl": "03/12",
@@ -173,45 +168,50 @@
     },
     {
       "lbl": "04/12",
-      "leads": 15,
-      "ventas": 1
+      "leads": 22,
+      "ventas": 3
+    },
+    {
+      "lbl": "05/12",
+      "leads": 17,
+      "ventas": 9
     }
   ],
   "sankey": [
     {
       "fuente": "meta_ad",
-      "total": 97,
-      "ai": 97,
+      "total": 113,
+      "ai": 113,
       "sin_ai": 0,
-      "ai_activo": 62,
-      "ai_aband": 34,
-      "ai_dup": 1,
+      "ai_activo": 73,
+      "ai_aband": 40,
+      "ai_dup": 0,
       "sinai_activo": 0,
       "sinai_aband": 0,
       "sinai_dup": 0,
-      "call": 42,
-      "chat": 20,
-      "call_cer": 6,
-      "call_sin": 36,
-      "chat_cer": 0,
-      "chat_sin": 20
+      "call": 50,
+      "chat": 23,
+      "call_cer": 5,
+      "call_sin": 45,
+      "chat_cer": 7,
+      "chat_sin": 16
     },
     {
       "fuente": "organic",
       "total": 2,
       "ai": 2,
       "sin_ai": 0,
-      "ai_activo": 0,
-      "ai_aband": 2,
+      "ai_activo": 1,
+      "ai_aband": 1,
       "ai_dup": 0,
       "sinai_activo": 0,
       "sinai_aband": 0,
       "sinai_dup": 0,
       "call": 0,
-      "chat": 0,
+      "chat": 1,
       "call_cer": 0,
       "call_sin": 0,
-      "chat_cer": 0,
+      "chat_cer": 1,
       "chat_sin": 0
     }
   ],
@@ -219,11 +219,11 @@
     "p50": 148,
     "p70": 147
   },
-  "sankey_periodo": "28/11 – 04/12 (últimos 7 días)",
+  "sankey_periodo": "29/11 – 05/12 (últimos 7 días)",
   "detalle_nuevos": [
     {
-      "ref": "8968",
-      "fecha": "04/12",
+      "ref": "8992",
+      "fecha": "05/12",
       "fuente": "meta_ad",
       "etapa": "Nuevo Lead - SIAN",
       "estatus": "Activo",
@@ -231,17 +231,89 @@
       "cerrador": "Peregrino SEH"
     },
     {
-      "ref": "8972",
-      "fecha": "04/12",
+      "ref": "8991",
+      "fecha": "05/12",
       "fuente": "meta_ad",
-      "etapa": "Cotización - SIAN",
-      "estatus": "won",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
       "prob": 0,
-      "cerrador": "Edgar Lorca"
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8990",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8987",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8989",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8984",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Data Collection y Calificación - SIAN",
+      "estatus": "costo_elevado",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8982",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8981",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8980",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Data Collection y Calificación - SIAN",
+      "estatus": "costo_elevado",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8978",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
     },
     {
       "ref": "-",
-      "fecha": "04/12",
+      "fecha": "05/12",
       "fuente": "meta_ad",
       "etapa": "(sin etapa)",
       "estatus": "Activo",
@@ -250,7 +322,7 @@
     },
     {
       "ref": "-",
-      "fecha": "04/12",
+      "fecha": "05/12",
       "fuente": "meta_ad",
       "etapa": "(sin etapa)",
       "estatus": "Activo",
@@ -259,7 +331,7 @@
     },
     {
       "ref": "-",
-      "fecha": "04/12",
+      "fecha": "05/12",
       "fuente": "meta_ad",
       "etapa": "(sin etapa)",
       "estatus": "Activo",
@@ -268,7 +340,7 @@
     },
     {
       "ref": "-",
-      "fecha": "04/12",
+      "fecha": "05/12",
       "fuente": "meta_ad",
       "etapa": "(sin etapa)",
       "estatus": "Activo",
@@ -277,7 +349,7 @@
     },
     {
       "ref": "-",
-      "fecha": "04/12",
+      "fecha": "05/12",
       "fuente": "meta_ad",
       "etapa": "(sin etapa)",
       "estatus": "Activo",
@@ -286,7 +358,7 @@
     },
     {
       "ref": "-",
-      "fecha": "04/12",
+      "fecha": "05/12",
       "fuente": "meta_ad",
       "etapa": "(sin etapa)",
       "estatus": "Activo",
@@ -295,61 +367,7 @@
     },
     {
       "ref": "-",
-      "fecha": "04/12",
-      "fuente": "meta_ad",
-      "etapa": "(sin etapa)",
-      "estatus": "Activo",
-      "prob": 0,
-      "cerrador": "(sin asignar)"
-    },
-    {
-      "ref": "-",
-      "fecha": "04/12",
-      "fuente": "meta_ad",
-      "etapa": "(sin etapa)",
-      "estatus": "Activo",
-      "prob": 0,
-      "cerrador": "(sin asignar)"
-    },
-    {
-      "ref": "-",
-      "fecha": "04/12",
-      "fuente": "meta_ad",
-      "etapa": "(sin etapa)",
-      "estatus": "Activo",
-      "prob": 0,
-      "cerrador": "(sin asignar)"
-    },
-    {
-      "ref": "-",
-      "fecha": "04/12",
-      "fuente": "meta_ad",
-      "etapa": "(sin etapa)",
-      "estatus": "Activo",
-      "prob": 0,
-      "cerrador": "(sin asignar)"
-    },
-    {
-      "ref": "-",
-      "fecha": "04/12",
-      "fuente": "meta_ad",
-      "etapa": "(sin etapa)",
-      "estatus": "Activo",
-      "prob": 0,
-      "cerrador": "(sin asignar)"
-    },
-    {
-      "ref": "-",
-      "fecha": "04/12",
-      "fuente": "meta_ad",
-      "etapa": "(sin etapa)",
-      "estatus": "Activo",
-      "prob": 0,
-      "cerrador": "(sin asignar)"
-    },
-    {
-      "ref": "-",
-      "fecha": "04/12",
+      "fecha": "05/12",
       "fuente": "meta_ad",
       "etapa": "(sin etapa)",
       "estatus": "Activo",
@@ -358,6 +376,141 @@
     }
   ],
   "detalle_ventas": [
+    {
+      "ref": "8992",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8991",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8990",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8987",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8989",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8984",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Data Collection y Calificación - SIAN",
+      "estatus": "costo_elevado",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8983",
+      "fecha": "04/12",
+      "fuente": "meta_ad",
+      "etapa": "Data Collection y Calificación - SIAN",
+      "estatus": "costo_elevado",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8981",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8980",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Data Collection y Calificación - SIAN",
+      "estatus": "costo_elevado",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8978",
+      "fecha": "05/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8977",
+      "fecha": "02/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8976",
+      "fecha": "04/12",
+      "fuente": "organic",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8975",
+      "fecha": "27/11",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "no_answer",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8940",
+      "fecha": "02/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
+    {
+      "ref": "8889",
+      "fecha": "30/11",
+      "fuente": "meta_ad",
+      "etapa": "Data Collection y Calificación - SIAN",
+      "estatus": "costo_elevado",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
     {
       "ref": "8972",
       "fecha": "04/12",
@@ -422,37 +575,10 @@
       "cerrador": "Peregrino SEH"
     },
     {
-      "ref": "8889",
-      "fecha": "30/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "Activo",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8940",
-      "fecha": "02/12",
-      "fuente": "meta_ad",
-      "etapa": "Nuevo Lead - SIAN",
-      "estatus": "Activo",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8958",
-      "fecha": "27/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "no_answer",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
       "ref": "8957",
       "fecha": "03/12",
       "fuente": "meta_ad",
-      "etapa": "Cotización - SIAN",
+      "etapa": "Propuesta Enviada - SIAN",
       "estatus": "won",
       "prob": 100,
       "cerrador": "Edgar Lorca"
@@ -497,7 +623,7 @@
       "ref": "8946",
       "fecha": "02/12",
       "fuente": "meta_ad",
-      "etapa": "Cotización - SIAN",
+      "etapa": "Propuesta Enviada - SIAN",
       "estatus": "won",
       "prob": 0,
       "cerrador": "Edgar Lorca"
@@ -560,7 +686,7 @@
       "ref": "8945",
       "fecha": "26/11",
       "fuente": "meta_ad",
-      "etapa": "Cotización - SIAN",
+      "etapa": "Propuesta Enviada - SIAN",
       "estatus": "won",
       "prob": 0,
       "cerrador": "Edgar Lorca"
@@ -969,121 +1095,13 @@
       "estatus": "no_answer",
       "prob": 0,
       "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8044",
-      "fecha": "03/10",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "not_interested",
-      "prob": 81,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8219",
-      "fecha": "23/10",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "no_answer",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8430",
-      "fecha": "07/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "costo_elevado",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8652",
-      "fecha": "21/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "costo_elevado",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8547",
-      "fecha": "17/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "costo_elevado",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8594",
-      "fecha": "18/11",
-      "fuente": "meta_ad",
-      "etapa": "Nuevo Lead - SIAN",
-      "estatus": "no_answer",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8495",
-      "fecha": "13/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "costo_elevado",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8659",
-      "fecha": "16/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "costo_elevado",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8527",
-      "fecha": "15/11",
-      "fuente": "meta_ad",
-      "etapa": "Nuevo Lead - SIAN",
-      "estatus": "no_answer",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8586",
-      "fecha": "17/11",
-      "fuente": "meta_ad",
-      "etapa": "Nuevo Lead - SIAN",
-      "estatus": "no_answer",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8599",
-      "fecha": "18/11",
-      "fuente": "meta_ad",
-      "etapa": "Nuevo Lead - SIAN",
-      "estatus": "no_answer",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8602",
-      "fecha": "18/11",
-      "fuente": "meta_ad",
-      "etapa": "Nuevo Lead - SIAN",
-      "estatus": "no_answer",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
     }
   ],
   "meta": {
     "spend": 6954.91,
     "updated": "17/06/2026",
-    "leads": 2007,
-    "cpl": 3.47,
+    "leads": 2030,
+    "cpl": 3.43,
     "auto": false
   }
 }

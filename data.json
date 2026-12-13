@@ -1,6 +1,6 @@
 {
-  "generado_en": "12/12/2026 02:19 (Cancún)",
-  "today_lbl": "12/12/2026",
+  "generado_en": "13/12/2026 00:46 (Cancún)",
+  "today_lbl": "13/12/2026",
   "mes_act": "12/2026",
   "mes_ant": "11/2026",
   "hoy": {
@@ -14,16 +14,16 @@
   "ayer": {
     "leads": 13,
     "activos": 13,
-    "ventas": 3,
-    "llamadas": 3,
-    "chats": 16,
+    "ventas": 1,
+    "llamadas": 0,
+    "chats": 13,
     "abandono": 0
   },
   "mtd": {
-    "leads": 217,
-    "ventas": 78,
+    "leads": 230,
+    "ventas": 79,
     "llamadas": 621,
-    "chats": 417
+    "chats": 430
   },
   "pm_full": {
     "leads": 557,
@@ -31,22 +31,22 @@
     "llamadas": 1389,
     "chats": 1123
   },
-  "pm_mtd_leads": 184,
+  "pm_mtd_leads": 213,
   "funnel": {
-    "leads": 2201,
-    "activos": 296,
-    "abandono": 1476,
+    "leads": 2214,
+    "activos": 307,
+    "abandono": 1478,
     "duplicado": 110,
-    "ventas": 630,
+    "ventas": 631,
     "ganados": 6
   },
   "fuentes": [
     {
       "fuente": "meta_ad",
-      "mtd": 213,
-      "act": 79,
-      "ventas": 74,
-      "total": 2146
+      "mtd": 226,
+      "act": 90,
+      "ventas": 75,
+      "total": 2159
     },
     {
       "fuente": "organic",
@@ -71,11 +71,6 @@
     }
   ],
   "daily": [
-    {
-      "lbl": "22/11",
-      "leads": 41,
-      "ventas": 6
-    },
     {
       "lbl": "23/11",
       "leads": 23,
@@ -170,26 +165,31 @@
       "lbl": "11/12",
       "leads": 13,
       "ventas": 3
+    },
+    {
+      "lbl": "12/12",
+      "leads": 13,
+      "ventas": 1
     }
   ],
   "sankey": [
     {
       "fuente": "meta_ad",
-      "total": 113,
-      "ai": 113,
+      "total": 104,
+      "ai": 104,
       "sin_ai": 0,
-      "ai_activo": 71,
-      "ai_aband": 42,
+      "ai_activo": 79,
+      "ai_aband": 25,
       "ai_dup": 0,
       "sinai_activo": 0,
       "sinai_aband": 0,
       "sinai_dup": 0,
-      "call": 61,
-      "chat": 10,
-      "call_cer": 20,
-      "call_sin": 41,
-      "chat_cer": 3,
-      "chat_sin": 7
+      "call": 56,
+      "chat": 23,
+      "call_cer": 17,
+      "call_sin": 39,
+      "chat_cer": 4,
+      "chat_sin": 19
     },
     {
       "fuente": "organic",
@@ -214,9 +214,18 @@
     "p50": 11,
     "p70": 10
   },
-  "sankey_periodo": "06/12 – 12/12 (últimos 7 días)",
+  "sankey_periodo": "07/12 – 13/12 (últimos 7 días)",
   "detalle_nuevos": [],
   "detalle_ventas": [
+    {
+      "ref": "9157",
+      "fecha": "12/12",
+      "fuente": "meta_ad",
+      "etapa": "Nuevo Lead - SIAN",
+      "estatus": "Activo",
+      "prob": 0,
+      "cerrador": "Peregrino SEH"
+    },
     {
       "ref": "9112",
       "fecha": "10/12",
@@ -927,22 +936,13 @@
       "estatus": "costo_elevado",
       "prob": 0,
       "cerrador": "Peregrino SEH"
-    },
-    {
-      "ref": "8889",
-      "fecha": "30/11",
-      "fuente": "meta_ad",
-      "etapa": "Data Collection y Calificación - SIAN",
-      "estatus": "costo_elevado",
-      "prob": 0,
-      "cerrador": "Peregrino SEH"
     }
   ],
   "meta": {
     "spend": 6954.91,
     "updated": "17/06/2026",
-    "leads": 2146,
-    "cpl": 3.24,
+    "leads": 2159,
+    "cpl": 3.22,
     "auto": false
   }
 }
